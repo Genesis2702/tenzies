@@ -1,0 +1,93 @@
+body {
+	font-family: 'Karla', sans-serif;
+	margin: 0;
+	background-color: #0B2434;
+	padding: 20px;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#root {
+	height: 100%;
+	width: 100%;
+	max-height: 600px;
+	max-width: 600px;
+}
+
+main {
+	background-color: #F5F5F5;
+	height: 100%;
+	border-radius: 10px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.title {
+	margin: 0px;
+	margin-top: 50px;
+	font-weight: bold;
+	font-size: 46px;
+	color: #2B283A;
+}
+
+.instructions {
+	margin: 0px;
+	margin-top: 5px;
+	font-weight: normal;
+	font-size: 24px;
+	color: #4A4E74;
+	max-width: 450px;
+	text-align: center;
+}
+
+.number-of-rolls {
+	margin: 0px;
+	margin-top: 30px;
+	font-weight: normal;
+	font-size: 24px;
+	color: #4A4E74;
+	text-align: center;
+	white-space: nowrap;
+	width: auto;
+	height: auto;
+}
+
+.dice-container {
+	margin-top: 20px;
+	display: grid;
+	grid-template: auto auto / repeat(5, 1fr);
+	gap: 30px;
+}
+
+.dice-container > button {
+	width: 70px;
+	height: 70px;
+	border: none;
+	border-radius: 10px;
+	background-color: #FFFFFF;
+	box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.15);
+	font-family: 'Karla', sans-serif;
+	font-weight: bold;
+	font-size: 1.95rem;
+	cursor: pointer;
+}
+
+.rollBtn {
+	margin-top: 60px;
+	font-family: 'Karla', sans-serif;
+	font-weight: bold;
+	font-size: 1.3rem;
+	white-space: nowrap;
+	width: auto;
+	height: auto;
+	padding: 10px 20px;
+	color: #FFFFFF;
+	background-color: #5035FF;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+}
